@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# raw survey files are not redistributed
+raw_data/
+
+# working copies from tonight, not part of the final project
+processed_data/*_old.*
+processed_data/*_rebuilt*
+processed_data/*_rebuild_check*
+processed_data/latinobarometro_harmonized*.csv

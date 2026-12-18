@@ -1,0 +1,7 @@
+year,n,country_missing,religion_missing,age_missing,age_group_missing,education_missing,weight_missing,unmapped_religion,unmapped_education,unmapped_age_group
+2009,22690,0,0,0,0,0,0,0,0,0
+2011,20204,0,0,0,0,0,0,0,0,0
+2013,22663,0,0,0,0,0,0,0,0,0
+2015,20250,0,0,0,0,0,0,0,0,0
+2016,20204,0,0,625,0,0,0,0,0,0
+2017,20200,0,0,582,0,0,0,0,0,0

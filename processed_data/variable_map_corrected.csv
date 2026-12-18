@@ -1,0 +1,8 @@
+target_name,2009_name,2011_name,2013_name,2015_name,2016_name,2017_name,notes
+country,idenpa,idenpa,idenpa,idenpa,idenpa,idenpa,Country interview code
+religion,s7,s18,s14,s16,s8,s9,2013 also has codes 15–19; preserved as distinct categories
+age_years,s6,s17,s11,s13,s6 (DOB),s7 (DOB),2016/2017 exact ages derived from DOB and interview date where unambiguous; invalid/ambiguous DOB left missing
+education_level_raw,s12,s21,s17,s19,s13,s14,Respondent education level/type; raw codes vary by wave
+education_level_harmonized,reeduc1,reeduc1,reeduc_1,reeduc_1,reeduc_1,reeduc.1,Common 1–7 recode used for cross-wave comparisons
+age_group_harmonized,reedad,reedad,reedad,reedad,reedad,reedad,Common 1–4 age-band recode
+weight,wt,wt,wt,wt,wt,wt,Wave sample weighting variable
