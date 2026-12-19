@@ -32,6 +32,7 @@ Full write-up and one-page summary: coming soon.
 ```
 religion-latam-project/
   README.md
+    decision_log.md                every analysis choice, with the reason and alternatives
   scripts/
     01_build_harmonized_data.R   reads the raw SAV files and builds one harmonized dataset
     02_analysis.R                the analysis: trends, countries, age, education, the 2015-16 jump

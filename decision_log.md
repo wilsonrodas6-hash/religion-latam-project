@@ -1,0 +1,22 @@
+# Decision log
+
+Every choice I made in this project, with the reason and what else I considered.
+
+| Date | Phase | Decision | Reason | Alternatives considered |
+|---|---|---|---|---|
+| Dec 7, 2026 | Process | Used the English-language file for every wave. | The variable map and labels are in English, and each wave also comes in a Spanish version with the same survey. | Using the Spanish files. |
+| Dec 7, 2026 | Process | Kept Spain in the build script and removed it in the analysis script. | Spain appears only in the 2009 and 2013 files and is outside the Latin American scope. Removing it leaves 18 countries and 121,266 respondents. | Dropping Spain in the build, which would lose the raw record. |
+| Dec 7, 2026 | Process | Grouped "Believer, not belonging to a church" under No religion. | It is about 1% of respondents or less in each wave, so it does not change the results much. | Keeping it as its own group, or grouping it under Other religion. |
+| Dec 7, 2026 | Process | Grouped Adventist, Jehovah's Witness and Mormon under Other religion. | Classifications vary and the groups are small. | Keeping each as its own category. |
+| Dec 7, 2026 | Process | Combined the Protestant and Evangelical sub-labels into one group. | Their counts swing between waves, so they cannot be compared label by label.  | Reporting each sub-label separately. |
+| Dec 7, 2026 | Process | Kept "don't know", "no answer" and "not asked" as their own codes in the harmonized data. | The processing notes say special values keep their meaning. They are excluded later, when percentages are calculated. | Treating them as missing values at load time. |
+| Dec 7, 2026 | Process | Used the age bands available in all six waves: 16-25, 26-40, 41-60 and 61+. | The brief planned 18-29, 30-44, 45-59 and 60+, but the harmonized age band is the only age variable comparable across all six waves. | Recoding exact age into the brief's brackets. |
+| Dec 7, 2026 | Process | Calculated exact age for 2016 and 2017 from date of birth and interview date, and left ambiguous dates missing. | Some dates of birth are invalid or ambiguous (625 cases in 2016, 582 in 2017). I did not infer age from birth year alone. Exact age is not used in any result. | Dropping those respondents. |
+| Dec 7, 2026 | Analyze | Excluded "don't know" and "no answer" responses from percentages. | They are a small share of respondents and are not a religious category. | Including them as a category. |
+| Dec 7, 2026 | Analyze | Showed key results with and without five countries (Dominican Republic, Nicaragua, El Salvador, Mexico, Honduras). | The 2015 to 2016 jump in No religion comes almost entirely from these five countries. | Reporting only the all-country trend. |
+| Dec 7, 2026 | Analyze | Analyzed education three ways: all ages, ages 26-40 only, and without the five countries. | Education overlaps with age and country, so the pattern needs to be checked more than one way before it is reported. | A single all-ages table. |
+| Dec 7, 2026 | Analyze | Did not pursue Question 5 (how many describe themselves as practicing). | The devoutness variable is worded differently across waves, was not found in 2016, and its answer scales may differ. | Using it for the years where it exists. |
+| Dec 7, 2026 | Analyze | Looked up age band labels with `grep()` instead of typing them. | The 26-40 label uses a longer dash, and a filter typed with a plain hyphen matched no rows and caused an error. | Typing the label. |
+| Dec 7, 2026 | Analyze | Described regional figures as averages across the 18 countries. | Weights rebalance within each country, so every country counts equally regardless of population. | Population-weighting the countries. |
+| Dec 18, 2026 | Process | Restored the original build script as `scripts/01_build_harmonized_data.R`. | I had misplaced it and rebuilt it from the processing notes. The original reproduced the saved dataset and the QA counts in the notes, so I kept it. | Keeping my rebuilt version, which resolved more 2016 ages than the notes reported. |
+| Dec 18, 2026 | Share | Did not include the raw Latinobarómetro files in the repository. | The data is available for non-commercial research and publication, but I would rather point to the source than redistribute it. The README explains where to download it. | Uploading the raw files. |
