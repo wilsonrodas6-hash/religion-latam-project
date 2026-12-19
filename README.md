@@ -19,7 +19,7 @@ How has religious affiliation changed across Latin America between 2009 and 2017
 
 ![Share of each religious group by year](04_analyze/outputs/trend_religion.png)
 
-Full write-up: [report PDF link or path]. One-page summary: [link or path].
+Full write-up and one-page summary: coming soon.
 
 ## Data
 
@@ -38,7 +38,7 @@ religion-latam-project/
   raw_data/                      not included; download from the source (see Data)
   processed_data/                harmonized dataset, processing notes, variable map, QA summaries
   04_analyze/outputs/            charts and result tables
-  [decision log and cleaning log files]
+  
 ```
 
 ## How to rerun it
