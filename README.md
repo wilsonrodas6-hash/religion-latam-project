@@ -19,7 +19,7 @@ How has religious affiliation changed across Latin America between 2009 and 2017
 
 ![Share of each religious group by year](04_analyze/outputs/trend_religion.png)
 
-Full write-up and one-page summary: coming soon.
+One-page summary: [one_page_summary.pdf](05_share/one_page_summary.pdf). Full report: coming soon.
 
 ## Data
 
